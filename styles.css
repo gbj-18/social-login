@@ -1,0 +1,147 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: rgb(233, 235, 236);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 
+    'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+    position: fixed;
+}
+body main .top{
+    height: 100vh;
+    width: 99vw;
+    display: flex;
+    flex-direction: row;
+}
+main .top .left .p1{
+    font-size: 60px;
+    font-weight: 1000;
+    width: 58%;
+    margin-bottom: 0px;
+    color: blue;
+}
+main .top .left{
+    width: 53vw;
+    height: 99vh;
+    /* border: 1px dotted; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    
+}
+main .top .left .text{
+    margin-left: 20vw;
+}
+main .top .left .text .p2{
+    font-size: 22px;
+    margin-top: 0px;;
+}
+main .top .right{
+    /* border: 1px solid; */
+    width: 49vw;
+    height: auto;
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    flex-flow: column wrap;
+}
+main .top .right .right-top{
+    background-color: white;
+    /* box-shadow: -6px -6px 20px 0.1px grey; */
+    padding: 20px;
+    width: 26vw ;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    margin: 20px;
+    border-radius: 6px;
+}
+main .top .right .right-top input{
+    font-size: 15px;
+    padding: 20px;
+    height: 5vh;
+    width: 95%;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+main .top .right .right-top button{
+    padding: 10px;
+}
+main .top .right .right-top .login{
+    width: 95%;
+    background-color: rgb(22, 103, 189);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 15px 0px;
+    font-size: 20px;
+    font-weight: bolder;
+}
+main .top .right .right-top .login:hover{
+    width: 95%;
+    background-color: rgba(22, 103, 189,0.9);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 15px 0px;
+    font-size: 20px;
+    font-weight: bolder;
+    cursor: pointer;
+}
+main .top .right .right-top .account{
+    border: none;
+    background-color: rgb(56, 186, 56);
+    border-radius: 5px;
+    width: 60%;
+    color: white;
+    font-size: 1em;
+    font-weight: bolder;
+}
+main .top .right .right-top .account:hover{
+    border: none;
+    background-color: rgba(56, 186, 56,0.9);
+    border-radius: 5px;
+    width: 60%;
+    color: white;
+    font-size: 1em;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+main .top .right .right-top .for-acc{
+    background-color: white;
+    margin: 15px 0px;
+    margin: 15px 5px;
+    font-size: 15px;
+    color: blue;
+
+}
+main .top .right .right-top .for-acc:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+main .top .right .right-top hr{
+    margin: 25px;
+}
+main .top .right .right-bottom{
+    width: 26vw;
+}
+main .top .right .right-bottom p{
+    margin-left: 55px;
+    font-size: 14px;
+    
+}
+main .top .right .right-bottom b:hover{
+    cursor: pointer;
+}
+main .bottom{
+    width: 99vw;
+    height: auto;
+    background-color: white;
+}
